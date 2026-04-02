@@ -10,7 +10,7 @@ export async function buildApp() {
 
   app.get("/teste", async () => ({
     status: true,
-    message: "FUNCIONOUUU!",
+    message: "Green! ✅",
   }));
 
   // CARREGAR ROTAS

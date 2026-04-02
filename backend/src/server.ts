@@ -1,11 +1,12 @@
 import { buildApp } from "./app.js";
+import { env } from "./config/env.js";
 
 async function bootstrap() {
   const app = await buildApp();
 
   try {
     await app.listen({
-      port: 3333,
+      port: env.PORT,
       host: "0.0.0.0",
     });
   } catch (err) {
