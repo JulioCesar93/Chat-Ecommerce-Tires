@@ -14,7 +14,7 @@ import {
 export const brands = pgTable("brands", {
   id: uuid("id").defaultRandom().primaryKey(),
   name: varchar("name", { length: 80 }).notNull(),
-  qualityCategory: varchar("quality_category", { length: 30 }).notNull(), // premium, intermediario, etc
+  qualityCategory: varchar("quality_category", { length: 30 }).notNull(), 
 
   createdAt: timestamp("created_at", { withTimezone: true })
     .defaultNow()
